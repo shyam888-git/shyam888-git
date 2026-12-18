@@ -53,8 +53,3 @@
 
 ###
 
-
-
-### 🐍 GitHub Contribution Snake (Dark Mode)
-
-![GitHub Snake Dark](https://github.com/shyam888-git/shyam888-git/blob/output/github-snake-dark.svg)
