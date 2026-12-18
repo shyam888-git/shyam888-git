@@ -1,9 +1,11 @@
-<h4 align="left">Hi 👋! My name is Shyam, I'm a React.js and Next.js Developer from Nepal.</h4>  
+<h4 align="left">Hi 👋! I'm Shyam Sharki, a Full Stack Developer from Nepal.</h4>
 
-- 🔹 Experienced in building dynamic and scalable web applications with React.js and Next.js  
-- 🔹 Proficient in server-side rendering (SSR) and static site generation (SSG) with Next.js  
-- 🔹 Skilled in integrating Material-UI (MUI) for modern and responsive UI components  
-- 🔹 Passionate about performance optimization and best practices in React and Next.js development  
+- 🔹 Associate Software Engineer at Meraki Techs, building web applications across front end and back end
+- 🔹 Front end: React.js and Next.js (SSR and SSG), with Material-UI (MUI) and Bootstrap for modern, responsive interfaces
+- 🔹 Back end: Django, REST APIs and PostgreSQL databases
+- 🔹 Dashboard design: turning data into clear, easy-to-read dashboards
+- 🔹 Projects: Notice Park and a Hospital Management System
+- 🔹 Passionate about performance, clean code and best practices
 
 ###
 
@@ -14,10 +16,6 @@
 
 ###
 
-<img align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
-
-###
-
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />
   <img width="12" />
@@ -25,13 +23,21 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="Next.js" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="HTML5" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3" />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="Bootstrap" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="Python" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="Django" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" />
 </div>
 
 ###
@@ -40,16 +46,7 @@
   <a href="https://www.linkedin.com/in/shyam-sharki/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
   </a>
-  <a href="mailto:youremail@gmail.com" target="_blank">
+  <a href="mailto:skshyam837@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
   </a>
-  <a href="https://discord.com/users/shyam2015" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Discord" />
-  </a>
-  <a href="https://www.instagram.com/yourusername/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram" />
-  </a>
 </div>
-
-###
-
